@@ -2,7 +2,7 @@
   "name": "ovos_spec_tools",
   "package": "ovos-spec-tools",
   "version": "1.0.0",
-  "title": "مكتبة ovos_spec_tools — مكتبة ovos_spec_tools للغة APL للغة APL",
+  "title": "مكتبة ovos_spec_tools للغة APL",
   "description": "مكتبة ovos_spec_tools للغة APL. كلمات عربية للغة APL تلف حزمة ovos_spec_tools.",
   "entry": "ovos_spec_tools_funcs.py",
   "license": "PSF-2.0",
