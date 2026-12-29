@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة ovos_spec_tools للغة APL
 
 مكتبة ovos_spec_tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ovos_spec_tools`.
